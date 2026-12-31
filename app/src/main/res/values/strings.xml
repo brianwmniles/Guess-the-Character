@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Xavier\'s Quiz Game</string>
+
+    <!-- Home screen -->
+    <string name="home_hero_title">Xavier\'s Character Game</string>
+    <string name="home_hero_badge">CHARACTER TRIVIA</string>
+    <string name="home_hero_subtitle">10 characters per round. Listen or read the clue and pick the match!</string>
+    <string name="home_choose_network_heading">Choose a Network</string>
+    <string name="home_mix_all_title">Mix All Networks</string>
+    <string name="home_mix_all_subtitle">Shuffle characters from all 4 networks</string>
+    <string name="home_coming_soon_heading">More Networks Coming Soon</string>
+    <string name="home_coming_soon_badge">Coming Soon</string>
+    <string name="home_play_cta">Play 10 Questions</string>
+    <string name="home_characters_count_format">%1$d characters</string>
+
+    <!-- Player stats & badges -->
+    <string name="stats_card_title">Your Quiz Record</string>
+    <string name="stats_rounds_label">Rounds</string>
+    <string name="stats_accuracy_label">Accuracy</string>
+    <string name="stats_badges_label">Badges</string>
+    <string name="stats_best_streak_label">Best Streak</string>
+    <string name="stats_view_badges_cta">Trophy Room</string>
+    <string name="badges_screen_title">Trophy Room</string>
+    <string name="badges_back_cd">Back to home</string>
+    <string name="badges_unlocked_summary_format">%1$d of %2$d Badges Unlocked</string>
+    <string name="badges_lifetime_summary_format">%1$d rounds completed • %2$d%% overall accuracy</string>
+    <string name="badges_status_unlocked">Unlocked</string>
+    <string name="badges_status_locked">In Progress</string>
+    <string name="results_new_badge_heading">New Badge Unlocked!</string>
+    <string name="results_new_badges_heading">New Badges Unlocked!</string>
+    <string name="results_lifetime_line_format">All-time: %1$d rounds • %2$d%% accuracy</string>
+    <string name="results_view_badges">View Trophy Room</string>
+
+    <!-- Quiz screen -->
+    <string name="quiz_back_cd">Back to networks</string>
+    <string name="quiz_question_progress_format">Question %1$d of %2$d</string>
+    <string name="quiz_score_format">Score %1$d</string>
+    <string name="quiz_streak_format">%1$d streak</string>
+    <string name="quiz_prompt_prefix">Who is…</string>
+    <string name="quiz_show_hint">Need a hint?</string>
+    <string name="quiz_hint_label">Hint</string>
+    <string name="quiz_correct_banner">Spot on!</string>
+    <string name="quiz_wrong_banner">Almost! It was %1$s</string>
+    <string name="quiz_from_title_format">From %1$s</string>
+    <string name="quiz_next_character">Next Character</string>
+    <string name="quiz_see_results">See Results</string>
+    <string name="quiz_leave_dialog_title">Leave this round?</string>
+    <string name="quiz_leave_dialog_body">Your current round progress will be cleared if you return to the network picker.</string>
+    <string name="quiz_leave_confirm">Leave</string>
+    <string name="quiz_leave_cancel">Keep Playing</string>
+
+    <!-- Results screen -->
+    <string name="results_heading_perfect">Legendary Character Master!</string>
+    <string name="results_heading_great">Superstar Fan!</string>
+    <string name="results_heading_good">Great Detective Work!</string>
+    <string name="results_heading_keep_trying">Fun Warm-Up Round!</string>
+    <string name="results_score_summary_format">You guessed %1$d out of %2$d characters right</string>
+    <string name="results_stat_accuracy">Accuracy</string>
+    <string name="results_stat_best_streak">Best Streak</string>
+    <string name="results_stat_hints_used">Hints Used</string>
+    <string name="results_review_heading">Round Recap</string>
+    <string name="results_play_again">Play Again</string>
+    <string name="results_switch_network">Choose Another Network</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_hero_stage">Colorful theater stage with stars and spotlights</string>
+    <string name="cd_correct_icon">Correct answer</string>
+    <string name="cd_wrong_icon">Incorrect answer</string>
+    <string name="cd_star_earned">Earned star</string>
+    <string name="cd_star_unearned">Empty star</string>
+    <string name="cd_streak_icon">Active streak</string>
+    <string name="cd_hint_icon">Show clue hint</string>
+    <string name="cd_shuffle_icon">Shuffle all networks</string>
+    <string name="cd_trophy_icon">Trophy Room badges</string>
+
+    <!-- Read-aloud controls -->
+    <string name="quiz_read_again">Read Aloud</string>
+    <string name="quiz_loading_voice">Loading voice…</string>
+    <string name="quiz_reading_now">Reading…</string>
+    <string name="quiz_stop_reading">Stop</string>
+    <string name="cd_mute_read_aloud">Mute read aloud</string>
+    <string name="cd_unmute_read_aloud">Turn on read aloud</string>
+    <string name="cd_read_hint_aloud">Read hint aloud</string>
+    <string name="cd_stop_reading_hint">Stop reading hint</string>
+    <string name="cd_character_portrait_format">Portrait of %1$s</string>
+</resources>

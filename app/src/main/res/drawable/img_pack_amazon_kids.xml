@@ -1,0 +1,163 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="640dp"
+    android:height="360dp"
+    android:viewportWidth="640"
+    android:viewportHeight="360">
+
+    <!-- Deep twilight-to-cerulean adventure sky -->
+    <path android:pathData="M0,0h640v360h-640z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="640"
+                android:endY="360"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF09355C" android:offset="0.0" />
+                <item android:color="#FF0077B6" android:offset="0.55" />
+                <item android:color="#FF00B4D8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft radial golden glow behind the storybook/museum portal -->
+    <path android:pathData="M320,170 m-170,0 a170,170 0 1,0 340,0 a170,170 0 1,0 -340,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="320"
+                android:centerY="170"
+                android:gradientRadius="170"
+                android:type="radial">
+                <item android:color="#88FFD166" android:offset="0.0" />
+                <item android:color="#2290E0EF" android:offset="0.6" />
+                <item android:color="#0000B4D8" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Playful distant clouds -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M45,98 C45,82 59,70 76,72 C84,56 108,54 120,68 C134,66 148,78 148,94 C148,108 136,118 122,118 L66,118 C54,118 45,109 45,98 Z" />
+    <path
+        android:fillColor="#2BFFFFFF"
+        android:pathData="M482,82 C482,69 494,58 508,60 C516,46 538,44 550,56 C562,55 574,66 574,79 C574,91 564,100 552,100 L500,100 C490,100 482,92 482,82 Z" />
+
+    <!-- Glowing golden crescent moon (Let's Go Luna nod) -->
+    <path
+        android:fillColor="#FFFFD166"
+        android:pathData="M112,72 A34,34 0 1,0 144,118 A26,26 0 1,1 112,72 Z" />
+
+    <!-- Swirling rainbow ribbon loop (Lyla in the Loop & Pinkalicious nod) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-10,248 C90,180 175,280 270,210 C365,140 445,250 545,175 C590,142 622,150 652,132"
+        android:strokeColor="#FFFF70A6"
+        android:strokeLineCap="round"
+        android:strokeWidth="12" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-10,262 C90,194 175,294 270,224 C365,154 445,264 545,189 C590,156 622,164 652,146"
+        android:strokeColor="#FFFFD166"
+        android:strokeLineCap="round"
+        android:strokeWidth="9" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M-10,274 C90,206 175,306 270,236 C365,166 445,276 545,201 C590,168 622,176 652,158"
+        android:strokeColor="#FF72EFDD"
+        android:strokeLineCap="round"
+        android:strokeWidth="7" />
+
+    <!-- Rolling storybook hills & City Island silhouette -->
+    <path
+        android:fillColor="#FF025A8B"
+        android:pathData="M0,295 Q160,235 330,285 T640,265 L640,360 L0,360 Z" />
+    <path
+        android:fillColor="#FF034068"
+        android:pathData="M0,315 Q200,268 410,310 T640,295 L640,360 L0,360 Z" />
+
+    <!-- Miniature skyline silhouettes on the right (City Island) -->
+    <path
+        android:fillColor="#FF0D5C8A"
+        android:pathData="M488,282h22v-54h-22z M516,280h28v-72h-28z M550,276h24v-46h-24z M580,272h26v-60h-26z" />
+    <path
+        android:fillColor="#FFFFE082"
+        android:pathData="M494,238h4v6h-4z M502,238h4v6h-4z M494,250h4v6h-4z M523,220h5v6h-5z M533,220h5v6h-5z M523,234h5v6h-5z M533,234h5v6h-5z M586,226h5v6h-5z M596,226h5v6h-5z" />
+
+    <!-- Secret Museum golden archway & open storybook in center -->
+    <path
+        android:fillColor="#FFFFB703"
+        android:pathData="M242,272 L242,164 A78,78 0 0,1 398,164 L398,272 Z" />
+    <path
+        android:fillColor="#FF14213D"
+        android:pathData="M256,272 L256,166 A64,64 0 0,1 384,166 L384,272 Z" />
+    <!-- Glowing time-portal swirl inside archway -->
+    <path android:pathData="M320,174 m-52,0 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="320"
+                android:centerY="174"
+                android:gradientRadius="52"
+                android:type="radial">
+                <item android:color="#FFFFFFFF" android:offset="0.0" />
+                <item android:color="#FF90E0EF" android:offset="0.5" />
+                <item android:color="#FF0077B6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Open magical storybook at the base of the portal (Super Why nod) -->
+    <path
+        android:fillColor="#FFFFF8EE"
+        android:pathData="M214,264 Q266,240 320,266 Q374,240 426,264 L416,308 Q368,288 320,310 Q272,288 224,308 Z" />
+    <path
+        android:fillColor="#FFE84D2E"
+        android:pathData="M210,270 L222,312 Q272,292 320,314 Q368,292 418,312 L430,270 L422,268 L412,304 Q366,284 320,306 Q274,284 228,304 L218,268 Z" />
+
+    <!-- Playful wildlife paw print badge on left (Wild Kratts nod) -->
+    <path
+        android:fillColor="#FF52B788"
+        android:pathData="M116,220 C102,220 92,232 95,244 C98,254 110,256 120,256 C130,256 142,254 145,244 C148,232 138,220 116,220 Z" />
+    <path
+        android:fillColor="#FF52B788"
+        android:pathData="M95,212 a9,11 0 1,0 18,0 a9,11 0 1,0 -18,0 M112,202 a9,11 0 1,0 18,0 a9,11 0 1,0 -18,0 M129,212 a9,11 0 1,0 18,0 a9,11 0 1,0 -18,0" />
+
+    <!-- Magnifying glass on right (Odd Squad nod) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M498,162 L528,192"
+        android:strokeColor="#FFFFB703"
+        android:strokeLineCap="round"
+        android:strokeWidth="12" />
+    <path
+        android:fillColor="#55CAF0F8"
+        android:pathData="M476,140 m-28,0 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0"
+        android:strokeColor="#FFFFD166"
+        android:strokeWidth="8" />
+
+    <!-- Musical notes (Pete the Cat nod) -->
+    <path
+        android:fillColor="#FFFFD166"
+        android:pathData="M190,118 L190,152 A9,7 0 1,1 182,146 L182,110 L214,102 L214,142 A9,7 0 1,1 206,136 L206,112 Z" />
+
+    <!-- Twinkling golden & white stars -->
+    <path
+        android:fillColor="#FFFFD166"
+        android:pathData="M245,62 L249,72 L260,72 L251,79 L254,89 L245,83 L236,89 L239,79 L230,72 L241,72 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M398,54 L401,62 L410,62 L403,67 L405,75 L398,70 L391,75 L393,67 L386,62 L395,62 Z" />
+    <path
+        android:fillColor="#FFFF70A6"
+        android:pathData="M562,126 L565,134 L574,134 L567,139 L569,147 L562,142 L555,147 L557,139 L550,134 L559,134 Z" />
+    <path
+        android:fillColor="#FF72EFDD"
+        android:pathData="M78,162 L81,170 L90,170 L83,175 L85,183 L78,178 L71,183 L73,175 L66,170 L75,170 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M320,44 L323,51 L330,54 L323,57 L320,64 L317,57 L310,54 L317,51 Z" />
+    <path
+        android:fillColor="#FFFFE082"
+        android:pathData="M438,112 L440,117 L445,119 L440,121 L438,126 L436,121 L431,119 L436,117 Z" />
+</vector>

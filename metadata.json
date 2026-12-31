@@ -1,0 +1,6 @@
+{
+  "name": "Xavier's Quiz Game",
+  "description": "Family character trivia across PBS Kids, Disney Movies, Netflix Kids, and Amazon Kids with lifetime stats and badges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
